@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1677408667 source:c:\users\marko\onedrive\desktop\kuvar\main.cpp
+	<iostream>
+	<vector>
+	<unordered_map>
+

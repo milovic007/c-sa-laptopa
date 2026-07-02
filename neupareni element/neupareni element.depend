@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1672659346 source:c:\users\marko\onedrive\desktop\programiranje\c++\neupareni element\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+
